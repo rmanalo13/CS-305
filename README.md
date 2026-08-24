@@ -1,5 +1,6 @@
 # CS-305
 Artemis Financial - Secure Software Practices
+
 Project Overview
 Who was the client and what issue did they want addressed?
 Artemis Financial is a consulting company that develops individualized financial plans for its customers, including savings, retirement, investments, and insurance. As part of an initiative to modernize its operations, the company needed to secure its public web interface. The primary issue was that the existing web application lacked secure communication mechanisms and data integrity checks. Artemis Financial required a data verification step (a checksum) and a secure transport protocol to protect sensitive client financial information from interception or tampering.
